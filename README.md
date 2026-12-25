@@ -12,10 +12,10 @@ A small Windows app that plays a click sound whenever you press a key.
 
 ## Download and install
 
-### [⬇️ Download Klik Keyboard for Windows](https://github.com/abdhilmyy/klik_keyboard/releases/latest/download/KlikKeyboard-Setup-1.10.2.exe)
+### [⬇️ Download Klik Keyboard for Windows](https://github.com/abdhilmyy/klik_keyboard/releases/latest/download/KlikKeyboard-Setup-1.10.3.exe)
 
 1. Download the installer.
-2. Double-click `KlikKeyboard-Setup-1.10.2.exe`.
+2. Double-click `KlikKeyboard-Setup-1.10.3.exe`.
 3. If Windows SmartScreen appears, click **More info**, then **Run anyway**.
 4. Click **Next** / **Install** to finish.
 
@@ -36,7 +36,7 @@ Build on Windows with the C# compiler included with .NET Framework 4. To create 
 
 1. Open the project folder on Windows.
 2. Double-click `build.bat` and wait for it to finish.
-3. The app is created at `build\KlikKeyboard.exe`. If NSIS is installed, the installer is created at `build\KlikKeyboard-Setup-1.10.2.exe`.
+3. The app is created at `build\KlikKeyboard.exe`. If NSIS is installed, the installer is created at `build\KlikKeyboard-Setup-1.10.3.exe`.
 
 NSIS is optional if you only need the app executable. To update an existing installation, run the generated installer. If no installer was created, exit the running app and launch `build\KlikKeyboard.exe`.
 

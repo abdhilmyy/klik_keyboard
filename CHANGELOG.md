@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.10.3
+- Replaced the application icon with the supplied keyboard and mouse artwork.
+
 ## 1.10.2
 - Split the switch sounds into Mechanical 1 and Mechanical 2, with 15 profiles in each category.
 

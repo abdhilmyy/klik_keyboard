@@ -7,7 +7,7 @@ using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
 [assembly: System.Reflection.AssemblyTitle("Klik Keyboard")]
-[assembly: System.Reflection.AssemblyVersion("1.10.2.0")]
+[assembly: System.Reflection.AssemblyVersion("1.10.3.0")]
 
 [assembly: System.Reflection.AssemblyCompany("M.ABD.H Corporation")]
 [assembly: System.Reflection.AssemblyProduct("Klik Keyboard")]

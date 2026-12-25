@@ -1,6 +1,6 @@
 Unicode true
 !include MUI2.nsh
-!define VER "1.10.2"
+!define VER "1.10.3"
 !define UN "Software\Microsoft\Windows\CurrentVersion\Uninstall\KlikKeyboard"
 Name "Klik Keyboard"
 OutFile "..\build\KlikKeyboard-Setup-${VER}.exe"
